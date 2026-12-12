@@ -1,0 +1,7 @@
+# https://www.vksflim.com/robots.txt
+# Everything public is crawlable (including /assets/ — Google needs the JS and CSS to render pages).
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://www.vksflim.com/sitemap.xml
