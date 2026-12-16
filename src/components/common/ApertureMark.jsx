@@ -4,7 +4,7 @@
  */
 const C = 200
 const R0 = 46 // iris opening
-const R1 = 128 // blade outer radius
+const R1 = 128 // blades outer radius
 const BLADES = 8
 
 const pt = (r, a) => [C + r * Math.cos(a), C + r * Math.sin(a)]
